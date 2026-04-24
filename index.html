@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mercury Matriculation School - Result Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="background-shapes" aria-hidden="true">
+      <span class="shape shape-1"></span>
+      <span class="shape shape-2"></span>
+      <span class="shape shape-3"></span>
+      <span class="shape shape-4"></span>
+    </div>
+
+    <main class="portal-container">
+      <header class="portal-header">
+        <img
+          src="logo.png"
+          alt="Mercury Matriculation School logo"
+          class="school-logo"
+        />
+        <h1>Mercury Matriculation School</h1>
+        <p class="subtitle">Student Result Portal</p>
+      </header>
+
+      <section class="search-card">
+        <label for="rollNumber">Enter Roll Number</label>
+        <div class="input-group">
+          <input
+            type="text"
+            id="rollNumber"
+            placeholder="Eg: 1"
+            maxlength="3"
+            autocomplete="off"
+          />
+          <button id="getResultBtn" type="button">Get Result</button>
+        </div>
+        <p id="message" class="message" role="status" aria-live="polite"></p>
+      </section>
+
+      <section id="resultCard" class="result-card hidden" aria-live="polite">
+        <h2>Result Details</h2>
+        <div class="result-grid">
+          <p><span>Student Name:</span> <strong id="studentName">-</strong></p>
+          <p><span>Roll Number:</span> <strong id="studentRoll">-</strong></p>
+          <p><span>Class:</span> <strong id="studentClass">5th Standard</strong></p>
+          <p><span>Grade:</span> <strong id="studentGrade">-</strong></p>
+          <p><span>Status:</span> <strong id="studentStatus">-</strong></p>
+          <p>
+            <span>Promotion:</span>
+            <strong id="studentPromotion">Promoted to 6th Standard</strong>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
